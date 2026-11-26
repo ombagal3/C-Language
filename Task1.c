@@ -8,7 +8,8 @@ void main()
  	printf("enter a"); 
  	scanf("%d", &a); 
  	
- 	printf("enter b");
+ 	printf("enter b");'
+   
  	scanf("%d", &b);
   
 
